@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "265701636258",
+    "firebase_url": "https://monitoringmujaer-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "monitoringmujaer",
+    "storage_bucket": "monitoringmujaer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:265701636258:android:c93fd5b40c6665a731fffb",
+        "android_client_info": {
+          "package_name": "com.example.monitoring_mujaer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmc-HdAApJVAqkCqDhKKqKkPXRKthJleE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:265701636258:android:e42795a7560e678031fffb",
+        "android_client_info": {
+          "package_name": "com.example.monitoring_mujaer_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmc-HdAApJVAqkCqDhKKqKkPXRKthJleE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
